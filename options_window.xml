@@ -806,6 +806,7 @@
             <TextAdapterName></TextAdapterName>
             <Data>Three (Ctrl)</Data>
             <LabelWidth>70</LabelWidth>
+        </CheckBoxDef>
 		<LabelDef>
 			<Color>
 				<R>192</R>

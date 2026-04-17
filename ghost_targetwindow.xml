@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+﻿<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
@@ -81,13 +81,13 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <FontName>ghost_arial09</FontName>
-<Width>22</Width>
+<Width>26</Width>
 <Height>16</Height>
 <MaxCharacters>32</MaxCharacters>
 <Color>
-<R>255</R>
-<G>255</G>
-<B>255</B>
+<R>199</R>
+<G>210</G>
+<B>254</B>
 <A>255</A>
 </Color>
 <Adapter>summary_target_hits</Adapter>
@@ -99,13 +99,13 @@
 
 <LabelDef>
 <Position>
-<X>36</X>
+<X>40</X>
 <Y>4</Y>
 </Position>
 <Color>
-<R>180</R>
+<R>165</R>
 <G>180</G>
-<B>180</B>
+<B>252</B>
 <A>255</A>
 </Color>
 <FontName>ghost_arial09</FontName>
@@ -122,9 +122,9 @@
 <Y>4</Y>
 </Position>
 <Color>
-<R>255</R>
-<G>255</G>
-<B>0</B>
+<R>225</R>
+<G>232</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_arial09</FontName>
@@ -452,3 +452,7 @@
 
 
 </Root_Element>
+
+
+
+

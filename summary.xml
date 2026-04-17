@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+﻿<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
@@ -184,9 +184,9 @@
 <Height>16</Height>
 <MaxCharacters>32</MaxCharacters>
 <Color>
-<R>255</R>
-<G>255</G>
-<B>255</B>
+<R>199</R>
+<G>210</G>
+<B>254</B>
 <A>255</A>
 </Color>
 <Adapter>summary_target_hits</Adapter>
@@ -198,13 +198,32 @@
 
 <LabelDef>
 <Position>
-<X>34</X>
+<X>35</X>
 <Y>-18</Y>
 </Position>
 <Color>
-<R>255</R>
-<G>255</G>
-<B>0</B>
+<R>165</R>
+<G>180</G>
+<B>252</B>
+<A>255</A>
+</Color>
+<FontName>ghost_arial09</FontName>
+<Width>8</Width>
+<Height>14</Height>
+<MaxCharacters>2</MaxCharacters>
+<Data>%</Data>
+</LabelDef>
+
+
+<LabelDef>
+<Position>
+<X>44</X>
+<Y>-18</Y>
+</Position>
+<Color>
+<R>199</R>
+<G>210</G>
+<B>254</B>
 <A>255</A>
 </Color>
 <FontName>ghost_arial09</FontName>
@@ -235,7 +254,7 @@
 <ControlId>summary_selfhp</ControlId>
 <Position>
 <X>11</X>
-<Y>0</Y>
+<Y>1</Y>
 </Position>
 <Alignment>
 <TopLeft>true</TopLeft>
@@ -244,6 +263,21 @@
 <AdapterName>summary_player_hits</AdapterName>
 <Width>200</Width>
 </StatusBarDef>
+
+
+<FullResizeImageDef>
+<ControlId>notches</ControlId>
+<Position>
+<X>10</X>
+<Y>-1</Y>
+</Position>
+<Alignment>
+<TopLeft>true</TopLeft>
+</Alignment>
+<TemplateName>thicklong bar notches</TemplateName>
+<Width>202</Width>
+<Height>20</Height>
+</FullResizeImageDef>
 
 
 <ScalarLabelDef>
@@ -259,15 +293,34 @@
 <Height>16</Height>
 <MaxCharacters>32</MaxCharacters>
 <Color>
-<R>255</R>
-<G>255</G>
-<B>255</B>
+<R>199</R>
+<G>210</G>
+<B>254</B>
 <A>255</A>
 </Color>
 <Adapter>summary_player_hits</Adapter>
 <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
 <EndAligned>true</EndAligned>
 </ScalarLabelDef>
+
+
+<LabelDef>
+<Position>
+<X>35</X>
+<Y>3</Y>
+</Position>
+<Color>
+<R>165</R>
+<G>180</G>
+<B>252</B>
+<A>255</A>
+</Color>
+<FontName>ghost_arial09</FontName>
+<Width>8</Width>
+<Height>14</Height>
+<MaxCharacters>2</MaxCharacters>
+<Data>%</Data>
+</LabelDef>
 
 
 <StatusBarDef>
@@ -313,15 +366,34 @@
 <Height>16</Height>
 <MaxCharacters>32</MaxCharacters>
 <Color>
-<R>102</R>
-<G>153</G>
-<B>102</B>
+<R>199</R>
+<G>210</G>
+<B>254</B>
 <A>255</A>
 </Color>
 <Adapter>summary_player_end</Adapter>
 <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
 <EndAligned>true</EndAligned>
 </ScalarLabelDef>
+
+
+<LabelDef>
+<Position>
+<X>35</X>
+<Y>21</Y>
+</Position>
+<Color>
+<R>165</R>
+<G>180</G>
+<B>252</B>
+<A>255</A>
+</Color>
+<FontName>ghost_arial09</FontName>
+<Width>8</Width>
+<Height>14</Height>
+<MaxCharacters>2</MaxCharacters>
+<Data>%</Data>
+</LabelDef>
 
 
 <StatusBarDef>
@@ -367,9 +439,9 @@
 <Height>16</Height>
 <MaxCharacters>32</MaxCharacters>
 <Color>
-<R>204</R>
-<G>204</G>
-<B>51</B>
+<R>199</R>
+<G>210</G>
+<B>254</B>
 <A>255</A>
 </Color>
 <Adapter>summary_player_power</Adapter>
@@ -378,19 +450,23 @@
 </ScalarLabelDef>
 
 
-<FullResizeImageDef>
-<ControlId>notches</ControlId>
+<LabelDef>
 <Position>
-<X>10</X>
-<Y>-2</Y>
+<X>35</X>
+<Y>32</Y>
 </Position>
-<Alignment>
-<TopLeft>true</TopLeft>
-</Alignment>
-<TemplateName>thicklong bar notches</TemplateName>
-<Width>202</Width>
-<Height>20</Height>
-</FullResizeImageDef>
+<Color>
+<R>165</R>
+<G>180</G>
+<B>252</B>
+<A>255</A>
+</Color>
+<FontName>ghost_arial09</FontName>
+<Width>8</Width>
+<Height>14</Height>
+<MaxCharacters>2</MaxCharacters>
+<Data>%</Data>
+</LabelDef>
 
 
 <StatusIconDef>
@@ -709,3 +785,7 @@
 
 
 </Root_Element>
+
+
+
+
