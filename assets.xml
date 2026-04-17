@@ -35,7 +35,10 @@
 <Include>ghost_mlxp.xml</Include>
 
 
-<Include>ghost_rpchart.xml</Include>
+<Include>divox_rrchart.xml</Include>
+
+
+<Include>divox_rrmini.xml</Include>
 
 
 <Include>ghost_targetwindow.xml</Include>
