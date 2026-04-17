@@ -114,9 +114,9 @@
 <Height>14</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>120</R>
-<G>200</G>
-<B>220</B>
+<R>255</R>
+<G>153</G>
+<B>51</B>
 <A>255</A>
 </Color>
 <Adapter>stats_realm_points</Adapter>
@@ -138,9 +138,9 @@
 <Height>14</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>120</R>
-<G>200</G>
-<B>220</B>
+<R>255</R>
+<G>153</G>
+<B>51</B>
 <A>255</A>
 </Color>
 <Adapter>realm_rank</Adapter>
