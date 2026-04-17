@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+﻿<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
@@ -71,9 +71,9 @@
 <Height>16</Height>
 <MaxCharacters>32</MaxCharacters>
 <Color>
-<R>255</R>
-<G>255</G>
-<B>255</B>
+<R>199</R>
+<G>210</G>
+<B>254</B>
 <A>255</A>
 </Color>
 <Adapter>summary_player_end</Adapter>
@@ -83,7 +83,28 @@
 </ScalarLabelDef>
 
 
+<LabelDef>
+<Position>
+<X>36</X>
+<Y>4</Y>
+</Position>
+<Color>
+<R>165</R>
+<G>180</G>
+<B>252</B>
+<A>255</A>
+</Color>
+<FontName>ghost_arial09</FontName>
+<Width>8</Width>
+<Height>14</Height>
+<MaxCharacters>2</MaxCharacters>
+<Data>%</Data>
+</LabelDef>
+
+
 </WindowTemplate>
 
 
 </Root_Element>
+
+

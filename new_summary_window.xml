@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
+﻿<?xml version="1.0" encoding="ISO-8859-1"?>
 <Root_Element ID="DAOCUi">
     <WindowTemplate>
         <Name>new_summary_window</Name>
@@ -182,10 +182,10 @@
             <Height>11</Height>
             <MaxCharacters>999</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>255</G>
-                <B>0</B>
-                <A>255</A>
+                <R>199</R>
+<G>210</G>
+<B>254</B>
+<A>255</A>
             </Color>
             <Data></Data>
             <EndAligned>false</EndAligned>
@@ -259,10 +259,10 @@
                 <GrowWidth>true</GrowWidth>
             </Alignment>
             <Color>
-                <R>255</R>
-                <G>255</G>
-                <B>0</B>
-                <A>255</A>
+                <R>199</R>
+<G>210</G>
+<B>254</B>
+<A>255</A>
             </Color>
             <FontName>arial11</FontName>
             <Width>118</Width>
@@ -599,3 +599,4 @@
 
 
 </Root_Element>
+

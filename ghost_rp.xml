@@ -1,9 +1,5 @@
-<?xml version="1.0"?>
+﻿<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
-
-<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
-<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
-
 
 <WindowTemplate>
 <Name>custom4_window</Name>
@@ -55,9 +51,6 @@
 </InvisibleButtonDef>
 
 
-<!-- RP Window -->
-
-
 <StatusBarDef>
 <ControlId>rp coarse</ControlId>
 <Position>
@@ -67,7 +60,7 @@
 <Alignment>
 <TopLeft>true</TopLeft>
 </Alignment>
-<TemplateName>g_xpbubble_orange</TemplateName>
+<TemplateName>g_xpbubble_blue</TemplateName>
 <AdapterName>realm_exp_coarse</AdapterName>
 <Width>100</Width>
 </StatusBarDef>
@@ -82,7 +75,7 @@
 <Alignment>
 <TopLeft>true</TopLeft>
 </Alignment>
-<TemplateName>g_xpbar_orange</TemplateName>
+<TemplateName>g_xpbar_blue</TemplateName>
 <AdapterName>realm_exp_fine</AdapterName>
 <Width>97</Width>
 </StatusBarDef>
@@ -114,9 +107,9 @@
 <Height>14</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>255</R>
-<G>153</G>
-<B>51</B>
+<R>165</R>
+<G>180</G>
+<B>252</B>
 <A>255</A>
 </Color>
 <Adapter>stats_realm_points</Adapter>
@@ -138,9 +131,9 @@
 <Height>14</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>255</R>
-<G>153</G>
-<B>51</B>
+<R>165</R>
+<G>180</G>
+<B>252</B>
 <A>255</A>
 </Color>
 <Adapter>realm_rank</Adapter>
