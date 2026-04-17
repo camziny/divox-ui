@@ -785,6 +785,21 @@
 
 
 <ButtonDef>
+<ControlId>rrmini</ControlId>
+<Position>
+<X>96</X>
+<Y>342</Y>
+</Position>
+<Alignment>
+<TopLeft>true</TopLeft>
+</Alignment>
+<TemplateName>g_generic_button_wide</TemplateName>
+<Label>Ext RR Mini</Label>
+<OnClickEvent>ToggleCustom14</OnClickEvent>
+</ButtonDef>
+
+
+<ButtonDef>
 <ControlId>social</ControlId>
 <Position>
 <X>243</X>
