@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml version="1.0" encoding="ISO-8859-1"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.71 -->
@@ -114,10 +114,10 @@
             <Height>12</Height>
             <MaxCharacters>128</MaxCharacters>
             <Color>
-                <R>199</R>
-<G>210</G>
-<B>254</B>
-<A>255</A>
+                <R>255</R>
+                <G>255</G>
+                <B>0</B>
+                <A>255</A>
             </Color>
             <Data>Bizquit</Data>
             <EndAligned>true</EndAligned>
@@ -127,4 +127,3 @@
     </WindowTemplate>
 
 </Root_Element>
-

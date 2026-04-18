@@ -23,22 +23,12 @@ catch {
     exit 1
 }
 
-robocopy $Source $Target /E /R:1 /W:1 /XD ".git" "themes" "textures" "tools" "Options" /NFL /NDL /NJH /NJS /NP
+robocopy $Source $Target /E /R:1 /W:1 /XD ".git" /NFL /NDL /NJH /NJS /NP
 $code = $LASTEXITCODE
 
 if ($code -ge 8) {
     Write-Error "Sync failed with robocopy exit code $code"
     exit $code
-}
-
-$texturesDir = Join-Path $Source "textures"
-if (Test-Path $texturesDir) {
-    robocopy $texturesDir $Target *.tga /R:1 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
-    $tcode = $LASTEXITCODE
-    if ($tcode -ge 8) {
-        Write-Error "Texture sync failed with robocopy exit code $tcode"
-        exit $tcode
-    }
 }
 
 Write-Output "Sync complete. robocopy exit code: $code"

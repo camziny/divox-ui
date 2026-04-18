@@ -11,9 +11,6 @@
 <Include>ghoststyles.xml</Include>
 
 
-<Include>divox_styles.xml</Include>
-
-
 <Include>ghost_toolbar.xml</Include>
 
 
@@ -39,12 +36,6 @@
 
 
 <Include>divox_rrchart.xml</Include>
-
-
-<Include>divox_rrmini.xml</Include>
-
-
-<Include>divox_theme.xml</Include>
 
 
 <Include>ghost_targetwindow.xml</Include>
@@ -239,18 +230,6 @@
 <Texture>
 <Name>status_effect_icon</Name>
 <File>custom/status_effect_icon.tga</File>
-</Texture>
-
-
-<Texture>
-<Name>g_divox_ui</Name>
-<File>custom/g_divox_ui.tga</File>
-</Texture>
-
-
-<Texture>
-<Name>g_ghost_ui</Name>
-<File>custom/g_ghost_ui.tga</File>
 </Texture>
 
 

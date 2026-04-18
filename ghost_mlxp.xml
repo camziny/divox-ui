@@ -1,5 +1,12 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+<!-- mlxp window -->
+
 
 <WindowTemplate>
 <Name>custom10_window</Name>
@@ -56,7 +63,7 @@
 <Alignment>
 <TopLeft>true</TopLeft>
 </Alignment>
-<TemplateName>g_smallfontbar_blue</TemplateName>
+<TemplateName>g_smallfontbar_purple</TemplateName>
 <AdapterName>master_exp</AdapterName>
 <Width>97</Width>
 </StatusBarDef>
@@ -72,9 +79,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>153</R>
+<G>153</G>
+<B>153</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -99,9 +106,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>master_exp</Adapter>

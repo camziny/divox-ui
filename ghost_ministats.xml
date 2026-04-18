@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
@@ -41,9 +41,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -70,9 +70,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_strength</Adapter>
@@ -90,9 +90,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -119,9 +119,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_constitution</Adapter>
@@ -139,9 +139,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -168,9 +168,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_dexterity</Adapter>
@@ -188,9 +188,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -217,9 +217,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_quickness</Adapter>
@@ -237,9 +237,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -266,9 +266,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_intelligence</Adapter>
@@ -286,9 +286,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -315,9 +315,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_empathy</Adapter>
@@ -335,9 +335,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -364,9 +364,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_piety</Adapter>
@@ -384,9 +384,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -413,9 +413,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_charisma</Adapter>
@@ -433,9 +433,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>153</R>
+<G>153</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -461,9 +461,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>153</R>
+<G>153</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_hitpoints</Adapter>
@@ -480,9 +480,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>153</R>
+<G>153</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -508,9 +508,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>153</R>
+<G>153</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_weapon_skill</Adapter>
@@ -527,9 +527,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>153</R>
+<G>153</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -555,9 +555,9 @@
 <Height>25</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>153</R>
+<G>153</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_armor_factor</Adapter>
@@ -568,5 +568,3 @@
 
 
 </Root_Element>
-
-

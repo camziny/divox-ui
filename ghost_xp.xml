@@ -1,5 +1,9 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
 
 <WindowTemplate>
 <Name>custom5_window</Name>
@@ -35,6 +39,9 @@
 <ToolTipID>32</ToolTipID>
 <TemplateName>g_highlight_background_groupsingle</TemplateName>
 </ButtonDef>
+
+
+<!-- XP Window -->
 
 
 <StatusBarDef>
@@ -89,9 +96,9 @@
 <CenterHorizontally>true</CenterHorizontally>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>102</R>
+<G>102</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -115,9 +122,9 @@
 <Height>14</Height>
 <MaxCharacters>3</MaxCharacters>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>102</R>
+<G>102</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>summary_exp_coarse</Adapter>
@@ -138,9 +145,9 @@
 <Height>14</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>102</R>
+<G>102</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>summary_exp_fine</Adapter>
@@ -160,9 +167,9 @@
 <Height>14</Height>
 <MaxCharacters>999</MaxCharacters>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>102</R>
+<G>102</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <Adapter>stats_level</Adapter>
@@ -179,9 +186,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>102</R>
+<G>102</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>
@@ -202,9 +209,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>102</R>
+<G>102</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_tahoma9</FontName>

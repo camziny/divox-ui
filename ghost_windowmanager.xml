@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
@@ -18,13 +18,13 @@
 <TitleWidth>300</TitleWidth>
 <TitleHeight>18</TitleHeight>
 <Width>400</Width>
-<Height>450</Height>
+<Height>400</Height>
 <ResizeableWidth>0</ResizeableWidth>
 <ResizeableHeight>0</ResizeableHeight>
 <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
 <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
 <MinWidth>400</MinWidth>
-<MinHeight>450</MinHeight>
+<MinHeight>400</MinHeight>
 <ContextTemplateName></ContextTemplateName>
 
 
@@ -38,8 +38,22 @@
 </Alignment>
 <TemplateName>g_window_background</TemplateName>
 <Width>400</Width>
-<Height>450</Height>
+<Height>400</Height>
 </FullResizeImageDef>
+
+
+<ImageAreaDef>
+<Position>
+<X>82</X>
+<Y>-90</Y>
+</Position>
+<Alignment>
+<TopLeft>true</TopLeft>
+<OffsetBottom>true</OffsetBottom>
+<CenterHorizontally>true</CenterHorizontally>
+</Alignment>
+<TemplateName>g_logo</TemplateName>
+</ImageAreaDef>
 
 
 <LabelDef>
@@ -53,17 +67,16 @@
 <CenterHorizontally>true</CenterHorizontally>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>255</B>
 <A>255</A>
 </Color>
 <FontName>ghost_verdana14bold</FontName>
-<Width>400</Width>
+<Width>300</Width>
 <Height>16</Height>
 <MaxCharacters>999</MaxCharacters>
-<Data>Divox UI Window Manager</Data>
-<TextCentered>true</TextCentered>
+<Data>Ghost UI Window Manager</Data>
 </LabelDef>
 
 
@@ -76,9 +89,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>51</R>
+<G>255</G>
+<B>51</B>
 <A>255</A>
 </Color>
 <FontName>button_large</FontName>
@@ -214,9 +227,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>51</R>
+<G>255</G>
+<B>51</B>
 <A>255</A>
 </Color>
 <FontName>button_large</FontName>
@@ -228,7 +241,7 @@
 
 
 <ButtonDef>
-<ControlId>divox toolbar</ControlId>
+<ControlId>ghost toolbar</ControlId>
 <Position>
 <X>32</X>
 <Y>142</Y>
@@ -236,8 +249,8 @@
 <Alignment>
 <TopLeft>true</TopLeft>
 </Alignment>
-<TemplateName>g_generic_button_wide</TemplateName>
-<Label>Action Bar</Label>
+<TemplateName>g_generic_button</TemplateName>
+<Label>Ghost</Label>
 <OnClickEvent>ToggleCustom9</OnClickEvent>
 </ButtonDef>
 
@@ -259,7 +272,7 @@
 
 <ImageAreaDef>
 <Position>
-<X>129</X>
+<X>97</X>
 <Y>145</Y>
 </Position>
 <Alignment>
@@ -290,9 +303,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>51</R>
+<G>255</G>
+<B>51</B>
 <A>255</A>
 </Color>
 <FontName>button_large</FontName>
@@ -437,9 +450,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>165</R>
-<G>180</G>
-<B>252</B>
+<R>51</R>
+<G>255</G>
+<B>51</B>
 <A>255</A>
 </Color>
 <FontName>button_large</FontName>
@@ -539,9 +552,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>102</B>
 <A>255</A>
 </Color>
 <FontName>button_large</FontName>
@@ -613,9 +626,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>102</B>
 <A>255</A>
 </Color>
 <FontName>button_large</FontName>
@@ -687,9 +700,9 @@
 <TopLeft>true</TopLeft>
 </Alignment>
 <Color>
-<R>199</R>
-<G>210</G>
-<B>254</B>
+<R>255</R>
+<G>255</G>
+<B>102</B>
 <A>255</A>
 </Color>
 <FontName>button_large</FontName>
@@ -772,21 +785,6 @@
 
 
 <ButtonDef>
-<ControlId>rrmini</ControlId>
-<Position>
-<X>32</X>
-<Y>354</Y>
-</Position>
-<Alignment>
-<TopLeft>true</TopLeft>
-</Alignment>
-<TemplateName>g_generic_button_wide</TemplateName>
-<Label>Ext RR Mini</Label>
-<OnClickEvent>ToggleCustom14</OnClickEvent>
-</ButtonDef>
-
-
-<ButtonDef>
 <ControlId>social</ControlId>
 <Position>
 <X>243</X>
@@ -856,11 +854,31 @@
 -->
 
 
+<LabelDef>
+<Position>
+<X>1</X>
+<Y>4</Y>
+</Position>
+<Alignment>
+<TopLeft>true</TopLeft>
+<OffsetBottom>true</OffsetBottom>
+<CenterHorizontally>true</CenterHorizontally>
+</Alignment>
+<Color>
+<R>51</R>
+<G>255</G>
+<B>51</B>
+<A>255</A>
+</Color>
+<FontName>arial9</FontName>
+<Width>240</Width>
+<Height>10</Height>
+<MaxCharacters>999</MaxCharacters>
+<Data>Green labeled items typically left on screen.</Data>
+</LabelDef>
+
+
 </WindowTemplate>
 
 
 </Root_Element>
-
-
-
-
