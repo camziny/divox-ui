@@ -155,7 +155,7 @@
             <FontName>arial9</FontName>
             <Adapter>stats_realm_points</Adapter>
             <ColorAdapter></ColorAdapter>
-            <Width>64</Width>
+            <Width>110</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Color>
