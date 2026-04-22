@@ -1592,7 +1592,7 @@
 				<A>255</A>
 			</Color>
 			<FontName>arial9</FontName>
-			<Width>50</Width>
+			<Width>72</Width>
 			<Height>18</Height>
 			<MaxCharacters>32</MaxCharacters>
 			<Position>
@@ -1615,7 +1615,7 @@
 			<Height>18</Height>
 			<MaxCharacters>32</MaxCharacters>
 			<Position>
-				<X>370</X>
+				<X>392</X>
 				<Y>64</Y>
 			</Position>
 			<Data>Merit Points:</Data>
@@ -1633,7 +1633,7 @@
 			<Height>18</Height>
 			<MaxCharacters>32</MaxCharacters>
 			<Position>
-				<X>434</X>
+				<X>456</X>
 				<Y>64</Y>
 			</Position>
 			<Adapter>guild_merit_points</Adapter>
