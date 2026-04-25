@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml version="1.0" encoding="iso-8859-1"?>
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Edited with the DAoC User Interface Editor v1.75 -->
@@ -13,10 +13,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>300</TitleWidth>
+        <TitleWidth>390</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>390</Width>
-        <Height>515</Height>
+        <Height>620</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -34,7 +34,7 @@
             </Alignment>
             <TemplateName>g_window_background</TemplateName>
             <Width>390</Width>
-            <Height>515</Height>
+            <Height>620</Height>
         </FullResizeImageDef>
         <LabelDef>
             <ControlId></ControlId>
@@ -65,7 +65,7 @@
             <ControlId>1016</ControlId>
             <Position>
                 <X>300</X>
-                <Y>493</Y>
+                <Y>595</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -365,56 +365,10 @@
             </Alignment>
             <TemplateName>g_generic_combobox</TemplateName>
         </ComboBoxDef>
-	<LabelDef>
-			<Color>
-				<R>192</R>
-				<G>192</G>
-				<B>192</B>
-				<A>255</A>
-			</Color>
-			<FontName>arial11</FontName>
-			<Width>125</Width>
-			<Height>15</Height>
-			<MaxCharacters>50</MaxCharacters>
-			<Data>Tooltip Transparency</Data>
-			<Position>
-				<X>40</X>
-				<Y>445</Y>
-			</Position>
-		</LabelDef>
-		<ComboBoxDef>
-			<Position>
-				<X>215</X>
-				<Y>438</Y>
-			</Position>
-			<Templatename>generic_combobox</Templatename>
-			<ControlId>1030</ControlId>
-		</ComboBoxDef>
-		<LabelDef>
-			<Color>
-				<R>192</R>
-				<G>192</G>
-				<B>192</B>
-				<A>255</A>
-			</Color>
-			<FontName>arial11</FontName>
-			<Width>125</Width>
-			<Height>15</Height>
-			<MaxCharacters>50</MaxCharacters>
-			<Data>Tooltip Delay</Data>
-			<Position>
-				<X>40</X>
-				<Y>465</Y>
-			</Position>
-		</LabelDef>
-				<ComboBoxDef>
-			<Position>
-				<X>215</X>
-				<Y>461</Y>
-			</Position>
-			<Templatename>generic_combobox</Templatename>
-			<ControlId>1031</ControlId>
-		</ComboBoxDef>
+	
+		
+		
+				
         <!--Figure Clip Plane-->
         <LabelDef>
             <ControlId></ControlId>
@@ -716,7 +670,7 @@
             <ControlId></ControlId>
             <Position>
                 <X>40</X>
-                <Y>465</Y>
+                <Y>520</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -741,7 +695,7 @@
             <ControlId></ControlId>
             <Position>
                 <X>30</X>
-                <Y>445</Y>
+                <Y>500</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -766,7 +720,7 @@
             <ControlId>1017</ControlId>
             <Position>
                 <X>125</X>
-                <Y>465</Y>
+                <Y>520</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -781,7 +735,7 @@
             <ControlId>1018</ControlId>
             <Position>
                 <X>177</X>
-                <Y>465</Y>
+                <Y>520</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -796,7 +750,7 @@
             <ControlId>1019</ControlId>
             <Position>
                 <X>265</X>
-                <Y>465</Y>
+                <Y>520</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -820,14 +774,14 @@
 			<MaxCharacters>50</MaxCharacters>
 			<Data>Spell Effects</Data>
 			<Position>
-				<X>40</X>
-				<Y>195</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 		</LabelDef>
 		<ComboBoxDef>
 			<Position>
-				<X>215</X>
-				<Y>195</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 			<ControlId>1005</ControlId>
 			<Templatename>generic_combobox</Templatename>
@@ -845,14 +799,14 @@
 			<MaxCharacters>50</MaxCharacters>
 			<Data>Ambient Music Volume</Data>
 			<Position>
-				<X>40</X>
-				<Y>150</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 		</LabelDef>
 		<ComboBoxDef>
 			<Position>
-				<X>215</X>
-				<Y>150</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 			<ControlId>1004</ControlId>
 			<Templatename>generic_combobox</Templatename>
@@ -870,14 +824,14 @@
 			<MaxCharacters>50</MaxCharacters>
 			<Data>Ambient Sounds Volume</Data>
 			<Position>
-				<X>40</X>
-				<Y>125</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 		</LabelDef>
 		<ComboBoxDef>
 			<Position>
-				<X>215</X>
-				<Y>125</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 			<ControlId>1003</ControlId>
 			<Templatename>generic_combobox</Templatename>
@@ -895,14 +849,14 @@
 			<MaxCharacters>50</MaxCharacters>
 			<Data>Music Volume</Data>
 			<Position>
-				<X>40</X>
-				<Y>100</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 		</LabelDef>
 		<ComboBoxDef>
 			<Position>
-				<X>215</X>
-				<Y>100</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 			<ControlId>1002</ControlId>
 			<Templatename>generic_combobox</Templatename>
@@ -920,14 +874,14 @@
 			<MaxCharacters>50</MaxCharacters>
 			<Data>Sound Effects Volume</Data>
 			<Position>
-				<X>40</X>
-				<Y>75</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 		</LabelDef>
 		<ComboBoxDef>
 			<Position>
-				<X>215</X>
-				<Y>75</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 			<Templatename>generic_combobox</Templatename>
 			<ControlId>1001</ControlId>
@@ -945,14 +899,14 @@
 			<MaxCharacters>50</MaxCharacters>
 			<Data>Names</Data>
 			<Position>
-				<X>30</X>
-				<Y>35</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 		</LabelDef>
 		<ComboBoxDef>
 			<Position>
-				<X>215</X>
-				<Y>35</Y>
+				<X>-10000</X>
+				<Y>-10000</Y>
 			</Position>
 			<ControlId>1000</ControlId>
 			<Templatename>generic_combobox</Templatename>
@@ -972,7 +926,7 @@
 			<Data>Spell Effect Icons</Data>
 			<Position>
 				<X>30</X>
-				<Y>465</Y>
+				<Y>545</Y>
 			</Position>
 		</LabelDef>
 		<!--SpellEffectIconsWidth-->
@@ -990,7 +944,7 @@
 			<Data>Width</Data>
 			<Position>
 				<X>40</X>
-				<Y>485</Y>
+				<Y>570</Y>
 			</Position>
 		</LabelDef>
 		<LabelDef>
@@ -1009,7 +963,7 @@
 			<MaxCharacters>32</MaxCharacters>
 			<Position>
 				<X>96</X>
-				<Y>485</Y>
+				<Y>570</Y>
 			</Position>
 			<Data>99</Data>
 			<ControlId>1025</ControlId>
@@ -1017,19 +971,19 @@
 		<ButtonDef>
 			<TemplateName>button_left</TemplateName>
 			<ControlId>1023</ControlId>
-			<Label/>
+			<Label />
 			<Position>
 				<X>86</X>
-				<Y>483</Y>
+				<Y>568</Y>
 			</Position>
 		</ButtonDef>
 		<ButtonDef>
 			<TemplateName>button_right</TemplateName>
 			<ControlId>1024</ControlId>
-			<Label/>
+			<Label />
 			<Position>
 				<X>128</X>
-				<Y>483</Y>
+				<Y>568</Y>
 			</Position>
 		</ButtonDef>
 		<!--SpellEffectIconsHeight-->
@@ -1047,7 +1001,7 @@
 			<Data>Height</Data>
 			<Position>
 				<X>165</X>
-				<Y>485</Y>
+				<Y>570</Y>
 			</Position>
 		</LabelDef>
 		<LabelDef>
@@ -1066,7 +1020,7 @@
 			<MaxCharacters>32</MaxCharacters>
 			<Position>
 				<X>221</X>
-				<Y>485</Y>
+				<Y>570</Y>
 			</Position>
 			<Data>99</Data>
 			<ControlId>1028</ControlId>
@@ -1074,31 +1028,77 @@
 		<ButtonDef>
 			<TemplateName>button_left</TemplateName>
 			<ControlId>1026</ControlId>
-			<Label/>
+			<Label />
 			<Position>
 				<X>211</X>
-				<Y>483</Y>
+				<Y>568</Y>
 			</Position>
 		</ButtonDef>
 		<ButtonDef>
 			<TemplateName>button_right</TemplateName>
 			<ControlId>1027</ControlId>
-			<Label/>
+			<Label />
 			<Position>
 				<X>253</X>
-				<Y>483</Y>
+				<Y>568</Y>
 			</Position>
 		</ButtonDef>
 		<!--SpellEffectIconsOrder-->
 		<CheckBoxDef>
 			<Position>
 				<X>290</X>
-				<Y>485</Y>
+				<Y>570</Y>
 			</Position>
 			<TemplateName>generic_check</TemplateName>
 			<Data>Oldest First</Data>
 			<LabelWidth>150</LabelWidth>
 			<ControlId>1029</ControlId>
         </CheckBoxDef>
-    </WindowTemplate>
+    <LabelDef>
+			<Color>
+				<R>192</R>
+				<G>192</G>
+				<B>192</B>
+				<A>255</A>
+			</Color>
+			<FontName>arial11</FontName>
+			<Width>125</Width>
+			<Height>15</Height>
+			<MaxCharacters>50</MaxCharacters>
+			<Data>Tooltip Transparency</Data>
+			<Position>
+				<X>40</X>
+				<Y>445</Y>
+			</Position>
+		</LabelDef><LabelDef>
+			<Color>
+				<R>192</R>
+				<G>192</G>
+				<B>192</B>
+				<A>255</A>
+			</Color>
+			<FontName>arial11</FontName>
+			<Width>125</Width>
+			<Height>15</Height>
+			<MaxCharacters>50</MaxCharacters>
+			<Data>Tooltip Delay</Data>
+			<Position>
+				<X>40</X>
+				<Y>470</Y>
+			</Position>
+		</LabelDef><ComboBoxDef>
+			<Position>
+				<X>215</X>
+				<Y>438</Y>
+			</Position>
+			<TemplateName>g_generic_combobox</TemplateName>
+			<ControlId>1030</ControlId>
+		</ComboBoxDef><ComboBoxDef>
+			<Position>
+				<X>215</X>
+				<Y>463</Y>
+			</Position>
+			<TemplateName>g_generic_combobox</TemplateName>
+			<ControlId>1031</ControlId>
+		</ComboBoxDef></WindowTemplate>
 </Root_Element>
